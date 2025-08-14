@@ -5,23 +5,28 @@
 
 <!-- Modal -->
 
-<div class="modal fade" id="sessionExpiry" tabindex="-1" role="dialog"
-aria-labelledby="modalTitle" aria-hidden="true">
-<div class="modal-dialog modal-dialog-centered" role="document">
-    <div class="model-content">
-        <div class="modal-header bg-danger text-white">
-            <h5 class="modal-title" id="modalTitle">Session Expired</h5>
-        </div>
-        <div class="modal-body">
-You have been inactive for a while. Your Session has expired.
-        </div>
-        <div class="modal-footer">
-            <button type="button" class="btn btn-secondary" data-dismiss="modal">Stay</button>
-<button type="button" class="btn btn-danger" (click)="logout()">Logout</button>
-        </div>
-
+<!-- Session Expiry Modal -->
+<div class="modal fade" id="sessionExpiry" tabindex="-1" aria-labelledby="sessionExpiryLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content shadow-lg rounded">
+      <div class="modal-header bg-danger text-white">
+        <h5 class="modal-title" id="sessionExpiryLabel">
+          <i class="bi bi-exclamation-triangle-fill me-2"></i> Session Expired
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <p class="fs-5">You have been inactive for a while.</p>
+        <p class="text-muted">Your session has expired.</p>
+      </div>
+      <div class="modal-footer justify-content-center">
+        <button type="button" class="btn btn-secondary px-4" data-bs-dismiss="modal">
+          Stay
+        </button>
+        <button type="button" class="btn btn-danger px-4" (click)="logout()">
+          Logout
+        </button>
+      </div>
     </div>
-
-</div>
-
+  </div>
 </div>
