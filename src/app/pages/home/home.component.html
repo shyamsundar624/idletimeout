@@ -1,0 +1,27 @@
+<div class="container mt-5">
+<h3>Welcome Home!</h3>
+<p>Remain idle for 10 second to see the model</p>
+</div>
+
+<!-- Modal -->
+
+<div class="modal fade" id="sessionExpiry" tabindex="-1" role="dialog"
+aria-labelledby="modalTitle" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="model-content">
+        <div class="modal-header bg-danger text-white">
+            <h5 class="modal-title" id="modalTitle">Session Expired</h5>
+        </div>
+        <div class="modal-body">
+You have been inactive for a while. Your Session has expired.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Stay</button>
+<button type="button" class="btn btn-danger" (click)="logout()">Logout</button>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
